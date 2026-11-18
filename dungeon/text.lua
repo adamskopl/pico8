@@ -8,13 +8,13 @@ text_languages = {
     LEVEL = "poziom",
     PRESS_ANY = "naciskaj guzika...",
     LEVEL1_INTRO = "zbierz nim znikna!",
-    LEVEL2_INTRO = "lewel dwa",
+    LEVEL2_INTRO = "niebieski daje moc",
   },
   EN = {
     LEVEL = "level",
     PRESS_ANY = "press any...",
     LEVEL1_INTRO = "collect before they vanish!",
-    LEVEL2_INTRO = "lvlv 2",
+    LEVEL2_INTRO = "blue gives power",
   },
 }
 text_timer_t = nil

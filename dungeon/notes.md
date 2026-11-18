@@ -8,25 +8,25 @@ moze niech rozsypują się w kierunku siły. ale - jest to rozsypanie jakby po p
 
 
 # FIRST LEVELS
+## LEVEL1 finishes...
+
+- napis ma sie nie pokazywac, kiedy level finished
+
 ## LEVEL 2
-### licznik zebranych monet
-
-
-POTRZEBNE POPRAWKI
-niech uzywac utils do animacji a nie tego dziwnego
-w text animated draw
-
-- zerbana moneta: symbol falujący i licznik ile na ile
-
 ### design
+
+będą długie korytarze
+najpierw trzeba zebrac i dostac info 'wcisnij X aby teleport'
+będzie też info, "cos zgubiles... (BLUE BILL ICON)"
+
+
+
 
 deisgn level... dobrze byloby uniknac po prostu spirali dlugich korytarzy
 moze zaczac sie niewinnie
 ALE. pojawi sie fiolka. fiolka daje 1 punkt mocy
 moze bedzie wiecej
 w kazdym razie musi byc niezbedne przemieszczac sie, aby zdazyc:wq
-
-
 
 - teleport
 - bez niego nie da sie skonczyc

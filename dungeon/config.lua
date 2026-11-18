@@ -1,9 +1,9 @@
 CONFIG = {
-  SKIP_INTRO = true,
+  SKIP_INTRO = false,
   CRY_SOUND = false, -- because it's soooo annoying
-  -- LANG = "PL",
-  LANG = "EN",
-  COINS_FOREVER = true,
+  LANG = "PL",
+  -- LANG = "EN",
+  COINS_FOREVER = false,
 }
 FLAGS = {
   WALL = 0,

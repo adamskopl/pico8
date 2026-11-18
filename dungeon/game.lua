@@ -128,8 +128,10 @@ function _draw()
   elseif state == STATE.GAME_WIN then
     GAME_WIN.draw()
   end
-  -- always draw
-  TEXT.draw_animated()
+
+  if state ~= STATE.GAME_WIN and state ~= STATE.GAME_OVER then
+    TEXT.draw_animated()
+  end
 end
 
 function check_win()
