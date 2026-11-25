@@ -1,5 +1,5 @@
 CONFIG = {
-  SKIP_INTRO = false,
+  SKIP_INTRO = true,
   CRY_SOUND = false, -- because it's soooo annoying
   LANG = "PL",
   -- LANG = "EN",

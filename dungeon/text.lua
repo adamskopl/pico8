@@ -7,7 +7,7 @@ text_languages = {
   PL = {
     LEVEL = "poziom",
     PRESS_ANY = "naciskaj guzika...",
-    LEVEL1_INTRO = "zbierz nim znikna!",
+    LEVEL1_INTRO = "zbierz zanim znikna!",
     LEVEL2_INTRO = "niebieski daje moc",
   },
   EN = {

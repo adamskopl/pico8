@@ -1,3 +1,44 @@
+# NEW GRAPHIC
+## DLACZEGO
+
+- skoro juz robię grę, ma byc moja. moj klimat
+- 
+
+## konkrety
+- chamska, prosta grafika. wiecej ruch sprites niz animacji klatkowej
+- moze cos na luzie bardziej jajcarskiego..
+- zostawiamy theme, bo wszystko pod niego zastosowane...
+- albo cos pojebanego albo cos jajcarskiego.
+
+- wiec cos pojebano jajcarskiego
+- moze dodac krew? jakis klimat mroczniejszy...
+- pobawic sie roznymi proof of concept
+
+## KONCEPT ANIMACJI
+
+- brak klatek, tylko podskakiwanie i wybuchy
+- koncentracja na dynamicznym gameplay
+
+## pomysly
+
+- glowa czarodzieja swini, klatka otwierania gęby, kiedy strzela
+- po prostu czarodziej swinia 8x8 i cos kombinujemy
+
+# biezace
+
+DALEJ
+- zapisac porzadnie ten koncept o polaczeniu game development + pisanie (gra, oryginalnosc, fabula, postacie...)
+- koniecznie by napisac pierwsza taka gre co mam plan krotka z wieloma wyborami i klimatyczna
+
+- zalozyc notatki na temat procesu game dev... plany etc
+- wiec Joplin... czy lokalne notes?
+  - chyba Joplin... na razie sie sprawdza w pelni
+
+# ogólne
+## level design, game design
+- w sumie skoro to robię, to przecież bardzo ważna część... 
+- więc szkolić się również w tym zakresie
+
 ---
 # fireball wizard death
 # Death: zostaje sam kapelusz 
@@ -8,30 +49,24 @@ moze niech rozsypują się w kierunku siły. ale - jest to rozsypanie jakby po p
 
 
 # FIRST LEVELS
-## LEVEL1 finishes...
 
-- napis ma sie nie pokazywac, kiedy level finished
+->> **MIEC OTWARTY IMG LEVEL DEMO** <<-
 
-## LEVEL 2
 ### design
 
 będą długie korytarze
 najpierw trzeba zebrac i dostac info 'wcisnij X aby teleport'
-będzie też info, "cos zgubiles... (BLUE BILL ICON)"
-
-
-
+będzie też info, "cos zostalo... (BLUE BILL ICON)"
 
 deisgn level... dobrze byloby uniknac po prostu spirali dlugich korytarzy
 moze zaczac sie niewinnie
 ALE. pojawi sie fiolka. fiolka daje 1 punkt mocy
 moze bedzie wiecej
-w kazdym razie musi byc niezbedne przemieszczac sie, aby zdazyc:wq
+w kazdym razie musi byc niezbedne przemieszczac sie, aby zdazyc
 
 - teleport
 - bez niego nie da sie skonczyc
 - zbierac pozostawione rowniez...
-
 
 ## CONCEPT
 
