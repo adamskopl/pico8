@@ -1,6 +1,11 @@
 MANA = {}
+mana_orbits = {}
 ORBIT_RADIUS_MANA = 4
 ORBIT_SPEED_MANA = 0.02
+
+function MANA.load()
+  mana_orbits = {}
+end
 
 function MANA.add(pos)
   local key = VEC.to_str(pos)

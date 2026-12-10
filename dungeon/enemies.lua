@@ -1,4 +1,5 @@
 ENEMIES = {}
+enemies = {}
 ENEMY_GRUNT = "ENEMY_GRUNT"
 
 function ENEMIES.new(pos_m, type, patrol)

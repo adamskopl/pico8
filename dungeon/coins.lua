@@ -1,4 +1,5 @@
 COINS = {}
+coins = {}
 COINS_TIME = {
   BLINK = 3,
   BLINK_LAST = 2,
@@ -28,6 +29,10 @@ function COINS.load(level)
     local c = COINS.new(config)
     add(coins, c)
   end
+end
+
+function COINS.clear()
+  coins = {}
 end
 
 function COINS.update()

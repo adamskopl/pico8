@@ -13,6 +13,9 @@ LEVEL_1 = {
   pos = VEC.new(1, 1),
   hero = VEC.new(6, 8),
   text_intro = TEXT.get("LEVEL1_INTRO"),
+  decorations = {
+    { type = DECORATIONS.TORCH, pos_m = VEC.new(2, 2) },
+  },
   coins = {
     { pos_m_trigger_tiles = { VEC.new(6, 8) }, pos_m = VEC.new(9, 8) },
     { pos_m_trigger_tiles = { VEC.new(4, 4), VEC.new(13, 13) }, pos_m = VEC.new(8, 9) },
@@ -35,8 +38,9 @@ LEVEL_2 = {
   pos = VEC.new(18, 1),
   hero = VEC.new(18, 16),
   text_intro = TEXT.get("LEVEL2_INTRO"),
+  decorations = {},
   coins = {
-    { pos_m_trigger_tiles = { VEC.new(18, 16) }, pos_m = VEC.new(33, 8) },
+    { pos_m_trigger_tiles = { VEC.new(18, 16) }, pos_m = VEC.new(25, 10) },
   },
   mana = {
     { pos_m = VEC.new(23, 8) },
@@ -53,9 +57,10 @@ function LEVEL.load_current()
 
   hero = HERO.new(pos_m_to_pos(LEVEL.level.hero))
   COINS.load(LEVEL.level)
-  fireballs = {}
-  mana_orbits = {}
+  FIREBALLS.load()
+  MANA.load()
   ENEMIES.load(LEVEL.level)
+  DECORATIONS.load(LEVEL.level)
   level_load_mana()
 end
 function level_load_mana()
@@ -63,7 +68,6 @@ function level_load_mana()
     return
   end
   for m in all(LEVEL.level.mana) do
-    printh("ad")
     MANA.add(pos_m_to_pos(m.pos_m))
   end
 end

@@ -1,4 +1,9 @@
 FIREBALLS = {}
+fireballs = {}
+
+function FIREBALLS.load()
+  fireballs = {}
+end
 
 function FIREBALLS.fire()
   local f = ENTITY.new(VEC.cp(hero.pos), VEC.cp(hero.dir))

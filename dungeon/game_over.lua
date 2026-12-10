@@ -24,7 +24,7 @@ function GAME_OVER.update()
       for c in all(coins) do
         EFFECTS.create_disappear(c.pos)
       end
-      coins = {}
+      COINS.clear()
     end
   end
 
