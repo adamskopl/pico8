@@ -1,4 +1,5 @@
 HERO = {}
+hero = nil
 ORBIT_RADIUS_HERO = 7
 ORBIT_SPEED_HERO = 0.015
 

@@ -1,3 +1,7 @@
+# <- PINNED
+
+- czytać THEORY OF FUN i kolejne książki o game design
+
 # Death: zostaje sam kapelusz 
 
 Wizard się rozsypuje. Zostaje kapelusz
@@ -8,8 +12,14 @@ moze niech rozsypują się w kierunku siły. ale - jest to rozsypanie jakby po p
 # FIRST LEVELS
 
 ->> **MIEC OTWARTY IMG LEVEL DEMO** <<-
+
 ## level 2
 ### OZDOBNIKI
+
+
+WROCIC DO ANIMACJI KLATKOWEJ?
+obecna animacja pixels wyglada jak gówno :)
+
 
 - jakies pochodnie czy co...
 - moglyby byc nawet w miejscach, gdzie nie mamy dostepu (tak jak te kolumny uciekające w mrok)

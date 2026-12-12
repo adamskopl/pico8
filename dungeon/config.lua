@@ -3,7 +3,7 @@ CONFIG = {
   CRY_SOUND = false, -- because it's soooo annoying
   LANG = "PL",
   -- LANG = "EN",
-  COINS_FOREVER = false,
+  COINS_FOREVER = true,
 }
 FLAGS = {
   WALL = 0,
@@ -22,6 +22,7 @@ GFX = {
   ENEMY_GRUNT = 148,
   CHEST = 99,
   HAT = 122,
+  TORCH = 232,
 }
 
 SFX = {

@@ -15,3 +15,5 @@
 13. Do not directly assign or modify state fields that belong to a specialized module or subsystem, such as an animation frame. Use the related module's setup and update functions so each result is handled by the module designed for it.
 14. If a coding task depends on a convention that is not documented here, stop and ask how it should be done instead of inferring the convention. Ask for confirmation before adding a clarified convention to this file.
 15. Treat anything the user says that looks like a coding convention as a candidate convention. Ask for confirmation before adding it to this file; do not add conventions automatically.
+16. This game project has no tests. Do not add or run tests unless explicitly requested, and do not mention unrun tests in change summaries.
+17. By default, keep configuration values private in the module that uses them. Add values to shared `CONFIG` only when multiple modules need them.

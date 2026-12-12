@@ -14,7 +14,8 @@ LEVEL_1 = {
   hero = VEC.new(6, 8),
   text_intro = TEXT.get("LEVEL1_INTRO"),
   decorations = {
-    { type = DECORATIONS.TORCH, pos_m = VEC.new(2, 2) },
+    { type = DECORATIONS.TORCH, pos_m = VEC.new(11, 6) },
+    { type = DECORATIONS.TORCH, pos_m = VEC.new(6, 11) },
   },
   coins = {
     { pos_m_trigger_tiles = { VEC.new(6, 8) }, pos_m = VEC.new(9, 8) },
@@ -59,6 +60,7 @@ function LEVEL.load_current()
   COINS.load(LEVEL.level)
   FIREBALLS.load()
   MANA.load()
+  PARTICLES.clear()
   ENEMIES.load(LEVEL.level)
   DECORATIONS.load(LEVEL.level)
   level_load_mana()

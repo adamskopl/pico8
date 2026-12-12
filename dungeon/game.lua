@@ -19,8 +19,6 @@ function _init()
   dir_choice_t = nil
   dir_choice_delay = 0.1
 
-  hero = nil
-
   state = STATE.LEVEL_INTRO
   LEVEL.load_next()
 end
@@ -76,7 +74,7 @@ function _update60()
     HERO.update()
     COINS.update()
     ENEMIES.update()
-    DECORATIONS.update()
+    PARTICLES.update()
     FIREBALLS.update()
     MANA.update()
     check_win()
@@ -114,6 +112,7 @@ function _draw()
 
     CAMERA.apply(LEVEL.level.pos.x * 8, LEVEL.level.pos.y * 8)
     DECORATIONS.draw()
+    PARTICLES.draw()
     COINS.draw()
     ENEMIES.draw()
     FIREBALLS.draw()
